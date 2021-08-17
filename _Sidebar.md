@@ -7,11 +7,12 @@
 - [Git Flow](https://github.com/fishing-gram/auth-server/wiki/Git-Flow)
 - [DB Modeling](https://github.com/fishing-gram/auth-server/wiki/DB-Modeling)
 
-### 📌 Rules
+### 📌 Rules & Convention
 
 - [Commit Rule](https://github.com/fishing-gram/auth-server/wiki/Commit-Convention)
 - [Issue Rule](https://github.com/fishing-gram/auth-server/wiki/Issue-Template)
 - [Pull Request Rule](https://github.com/fishing-gram/auth-server/wiki/PR-Convention)
+- [Code Convention]()
 
 ### 📱 Benchmarking
 
@@ -29,7 +30,7 @@
 ### ✨ Feature
 
 <details>
-    <summary>📝 목차</summary>
+    <summary>👨‍👩‍👦 회원관리</summary>
 
 <br />
 
@@ -40,17 +41,36 @@
 
 </details>
 
-### 📎 Research
+### 🔎 Research
 
 <details>
-    <summary> 📦 Node Modules </summary>
+    <summary>📦 NPM Packages</summary>
 
 <br />
 
-- [typeorm](https://typeorm.io/#/)
-- [class-validator](https://github.com/typestack/class-validator)
-- [passport](https://www.passportjs.org/)
-- [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken)
-- [winston](https://github.com/winstonjs/winston)
+- validation
+
+  - [class-transformer](https://www.npmjs.com/package/class-transformer)
+  - [class-validator](https://www.npmjs.com/package/class-validator)
+
+- query
+
+  - [pg](https://www.npmjs.com/package/pg)
+  - [typeorm](https://typeorm.io/#/)
+
+- oauth
+
+  - [bcrypt](https://www.npmjs.com/package/bcrypt)
+  - [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken)
+  - [passport](https://www.npmjs.com/package/passport)
+
+- logger
+
+  - [winston](https://www.npmjs.com/package/winston)
+  - [winston-daily-rotate-file](https://www.npmjs.com/package/winston-daily-rotate-file)
+
+- api-docs
+  - [swagger-jsdoc](https://www.npmjs.com/package/swagger-jsdoc)
+  - [swagger-ui-express](https://www.npmjs.com/package/swagger-ui-express)
 
 </details>
