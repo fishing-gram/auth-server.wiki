@@ -13,12 +13,16 @@
 - [Issue Rule](https://github.com/fishing-gram/auth-server/wiki/Issue-Template)
 - [Pull Request Rule](https://github.com/fishing-gram/auth-server/wiki/PR-Convention)
 
+### 📱 Benchmarking
+
+- [피싱태그](https://github.com/fishing-gram/auth-server/wiki/Benchmarking)
+
 ### ✨ Feature
 
-- [로그인](https://github.com/fishing-gram/auth-server/wiki/로그인)
-- [아이디 찾기](https://github.com/fishing-gram/auth-server/wiki/아이디-찾기)
-- [비밀번호 찾기](https://github.com/fishing-gram/auth-server/wiki/비밀번호-찾기)
-- [회원 가입](https://github.com/fishing-gram/auth-server/wiki/회원가입)
+- [로그인](https://github.com/fishing-gram/auth-server/wiki/fishing-gram/로그인)
+- [아이디 찾기](https://github.com/fishing-gram/auth-server/wiki/fishing-gram/아이디-찾기)
+- [비밀번호 찾기](https://github.com/fishing-gram/auth-server/wiki/fishing-gram/비밀번호-찾기)
+- [회원 가입](https://github.com/fishing-gram/auth-server/wiki/fishing-gram/회원가입)
 
 ### 📎 Research
 
